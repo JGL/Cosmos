@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/README
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/Makefile
+END
+LICENSE
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/LICENSE
+END
+TODO
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/TODO
+END
+make.MinGW32.bat
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/make.MinGW32.bat
+END
+CHANGES
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/CHANGES
+END

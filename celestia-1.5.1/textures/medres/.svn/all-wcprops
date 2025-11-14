@@ -1,0 +1,425 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres
+END
+rhea.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/rhea.jpg
+END
+deimos.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/deimos.jpg
+END
+ganymede.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/ganymede.jpg
+END
+phobos.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/phobos.jpg
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/Makefile.am
+END
+moonbump.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/moonbump.jpg
+END
+hyperion.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/hyperion.jpg
+END
+mars.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/mars.jpg
+END
+phoebe.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/phoebe.jpg
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/Makefile.in
+END
+enceladus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/enceladus.jpg
+END
+mimas.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/mimas.jpg
+END
+asteroid.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/asteroid.jpg
+END
+astar.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/astar.jpg
+END
+iapetus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/iapetus.jpg
+END
+bstar.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/bstar.jpg
+END
+amalthea.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/amalthea.jpg
+END
+exo-class5night.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class5night.jpg
+END
+pluto-lok-spec.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/pluto-lok-spec.jpg
+END
+exo-class1.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class1.jpg
+END
+exo-class2.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class2.jpg
+END
+gstar.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/gstar.jpg
+END
+exo-class3.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class3.jpg
+END
+exo-class4.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class4.jpg
+END
+exo-class5.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class5.jpg
+END
+oberon.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/oberon.jpg
+END
+mstar.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/mstar.jpg
+END
+prometheus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/prometheus.jpg
+END
+europa.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/europa.jpg
+END
+epimetheus-lok.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/epimetheus-lok.jpg
+END
+earthnight.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/earthnight.jpg
+END
+dione.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/dione.jpg
+END
+iss-mc31.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/iss-mc31.jpg
+END
+umbriel.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/umbriel.jpg
+END
+venuslike.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/venuslike.jpg
+END
+moon.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/moon.jpg
+END
+venussurface.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/venussurface.jpg
+END
+browndwarf.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/browndwarf.jpg
+END
+tethys.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/tethys.jpg
+END
+hyperion-lok.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/hyperion-lok.jpg
+END
+iss-cap1.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/iss-cap1.jpg
+END
+mercury.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/mercury.jpg
+END
+idamosaic.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/idamosaic.jpg
+END
+titania.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/titania.jpg
+END
+charon-lok.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/charon-lok.jpg
+END
+titan-clouds.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/titan-clouds.jpg
+END
+gaspramosaic.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/gaspramosaic.jpg
+END
+callisto.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/callisto.jpg
+END
+iss-sol1.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/iss-sol1.jpg
+END
+miranda.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/miranda.jpg
+END
+iss-mc1.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/iss-mc1.jpg
+END
+neptune.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/neptune.jpg
+END
+titan.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/titan.jpg
+END
+triton.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/triton.jpg
+END
+janus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/janus.jpg
+END
+jupiter.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/jupiter.jpg
+END
+charon-lok-spec.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/charon-lok-spec.jpg
+END
+pluto-lok.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/pluto-lok.jpg
+END
+marsbump.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/marsbump.jpg
+END
+ariel.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/ariel.jpg
+END
+earth-clouds.png
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/earth-clouds.png
+END
+venuslikenight.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/venuslikenight.jpg
+END
+venus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/venus.jpg
+END
+proteus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/proteus.jpg
+END
+earth.png
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/earth.png
+END
+io.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/io.jpg
+END
+eros.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/eros.jpg
+END
+epimetheus.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/epimetheus.jpg
+END
+saturn.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/saturn.jpg
+END
+exo-class4night.jpg
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/textures/medres/exo-class4night.jpg
+END

@@ -1,0 +1,257 @@
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders
+END
+haze2_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/haze2_arb.vp
+END
+star_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/star_arb.vp
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/Makefile.in
+END
+bumphaze_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/bumphaze_arb.vp
+END
+diffuse_texoff.vp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse_texoff.vp
+END
+specular_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/specular_arb.vp
+END
+shadow_on_rings_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/shadow_on_rings_nv.fp
+END
+diffuse_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse_nv.fp
+END
+diffuse_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse_arb.vp
+END
+bumphaze.vp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/bumphaze.vp
+END
+simple_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/simple_arb.vp
+END
+specular.vp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/specular.vp
+END
+texphong_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/texphong_arb.vp
+END
+diffuse.vp
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse.vp
+END
+eclipse1_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/eclipse1_nv.fp
+END
+ringshadow_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/ringshadow_arb.vp
+END
+simple.vp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/simple.vp
+END
+eclipse2_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/eclipse2_nv.fp
+END
+shadowtex_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/shadowtex_arb.vp
+END
+diffuse2_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse2_arb.vp
+END
+bumpdiffuse_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/bumpdiffuse_nv.fp
+END
+bumpdiffuse_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/bumpdiffuse_arb.vp
+END
+night_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/night_arb.vp
+END
+ell_galaxy_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/ell_galaxy_arb.vp
+END
+ringshadow.vp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/ringshadow.vp
+END
+shadowtex.vp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/shadowtex.vp
+END
+diffuse_texoff2_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse_texoff2_arb.vp
+END
+rings_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/rings_arb.vp
+END
+glossmap_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/glossmap_arb.vp
+END
+night.vp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/night.vp
+END
+bumpdiffuse.vp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/bumpdiffuse.vp
+END
+haze_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/haze_arb.vp
+END
+texphong_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/texphong_nv.fp
+END
+night2_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/night2_arb.vp
+END
+rings.vp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/rings.vp
+END
+multishadow_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/multishadow_arb.vp
+END
+texphong_alpha_nv.fp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/texphong_alpha_nv.fp
+END
+specular2_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/specular2_arb.vp
+END
+diffuse_texoff_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/diffuse_texoff_arb.vp
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/Makefile.am
+END
+texphong_alpha_arb.vp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/texphong_alpha_arb.vp
+END
+haze.vp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/shaders/haze.vp
+END

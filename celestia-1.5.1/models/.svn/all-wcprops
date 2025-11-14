@@ -1,0 +1,461 @@
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models
+END
+eros.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/eros.3ds
+END
+epimetheus.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/epimetheus.3ds
+END
+bacchus.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/bacchus.3ds
+END
+vesta.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/vesta.cmod
+END
+galileo.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/galileo.3ds
+END
+pandora.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/pandora.cmod
+END
+deimos.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/deimos.3ds
+END
+castalia.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/castalia.3ds
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/Makefile.am
+END
+huygens.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/huygens.3ds
+END
+vesta.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/vesta.3ds
+END
+phobos.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/phobos.cmod
+END
+ky26.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/ky26.cmod
+END
+marsglobalsurvr.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/marsglobalsurvr.3ds
+END
+ida.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/ida.cmod
+END
+geographos.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/geographos.cmod
+END
+golevka.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/golevka.3ds
+END
+phobos.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/phobos.3ds
+END
+hubble.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/hubble.cmod
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/Makefile.in
+END
+phoebe.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/phoebe.cmod
+END
+hyperion.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/hyperion.3ds
+END
+geographos.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/geographos.3ds
+END
+phoebe.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/phoebe.3ds
+END
+toutatis.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/toutatis.cmod
+END
+gaspra.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/gaspra.cmod
+END
+halley.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/halley.cmod
+END
+janus.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/janus.cmod
+END
+amalthea.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/amalthea.3ds
+END
+S0.png
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/S0.png
+END
+mercury7.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/mercury7.3ds
+END
+halley.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/halley.3ds
+END
+roughsphere.cms
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/roughsphere.cms
+END
+cassini.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/cassini.3ds
+END
+prometheus.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/prometheus.3ds
+END
+ida.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/ida.3ds
+END
+iss.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/iss.3ds
+END
+hubble.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/hubble.3ds
+END
+bacchus.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/bacchus.cmod
+END
+eros.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/eros.cmod
+END
+epimetheus.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/epimetheus.cmod
+END
+gemini.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/gemini.3ds
+END
+deimos.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/deimos.cmod
+END
+kleopatra.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/kleopatra.cmod
+END
+gaspra.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/gaspra.3ds
+END
+golevka.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/golevka.cmod
+END
+kleopatra.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/kleopatra.3ds
+END
+marsodyssey.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/marsodyssey.3ds
+END
+prometheus.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/prometheus.cmod
+END
+pandora.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/pandora.3ds
+END
+apollo.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/apollo.3ds
+END
+larissa.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/larissa.cmod
+END
+proteus.cms
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/proteus.cms
+END
+proteus.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/proteus.cmod
+END
+larissa.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/larissa.3ds
+END
+Sa.png
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/Sa.png
+END
+Sb.png
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/Sb.png
+END
+E0.png
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/E0.png
+END
+Sc.png
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/Sc.png
+END
+MilkyWay.png
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/MilkyWay.png
+END
+eros.cms
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/eros.cms
+END
+amalthea.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/amalthea.cmod
+END
+castalia.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/castalia.cmod
+END
+toutatis.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/toutatis.3ds
+END
+janus.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/janus.3ds
+END
+borrelly.cms
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/borrelly.cms
+END
+skylab.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/skylab.3ds
+END
+hyperion.cmod
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/hyperion.cmod
+END
+hyperion.cms
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/hyperion.cms
+END
+mir.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/mir.3ds
+END
+ky26.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/ky26.3ds
+END
+SBa.png
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/SBa.png
+END
+SBb.png
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/SBb.png
+END
+proteus.3ds
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/proteus.3ds
+END
+SBc.png
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/SBc.png
+END
+asteroid.cms
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/models/asteroid.cms
+END

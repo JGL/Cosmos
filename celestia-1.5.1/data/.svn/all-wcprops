@@ -1,0 +1,239 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data
+END
+stars.dat
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/stars.dat
+END
+ida_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/ida_locs.ssc
+END
+jupitermoons_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/jupitermoons_locs.ssc
+END
+galileo.xyz
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/galileo.xyz
+END
+ring_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/ring_locs.ssc
+END
+visualbins.stc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/visualbins.stc
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/Makefile.am
+END
+mars_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/mars_locs.ssc
+END
+earth_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/earth_locs.ssc
+END
+stars.txt
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/stars.txt
+END
+huygens.xyz
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/huygens.xyz
+END
+world-capitals.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/world-capitals.ssc
+END
+extrasolar.stc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/extrasolar.stc
+END
+deepsky.dsc
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/deepsky.dsc
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/Makefile.in
+END
+hdxindex.dat
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/hdxindex.dat
+END
+asteroids.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/asteroids.ssc
+END
+gaspra_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/gaspra_locs.ssc
+END
+revised.stc
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/revised.stc
+END
+saturnmoons_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/saturnmoons_locs.ssc
+END
+uranusmoons_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/uranusmoons_locs.ssc
+END
+spacecraft.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/spacecraft.ssc
+END
+starnames.dat
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/starnames.dat
+END
+solarsys.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/solarsys.ssc
+END
+venus_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/venus_locs.ssc
+END
+saoxindex.dat
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/saoxindex.dat
+END
+extrasolar.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/extrasolar.ssc
+END
+eros_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/eros_locs.ssc
+END
+moon_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/moon_locs.ssc
+END
+comets.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/comets.ssc
+END
+asterisms.dat
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/asterisms.dat
+END
+spectbins.stc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/spectbins.stc
+END
+cassini.xyz
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/cassini.xyz
+END
+outersys.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/outersys.ssc
+END
+marsmoons_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/marsmoons_locs.ssc
+END
+nearstars.stc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/nearstars.stc
+END
+merc_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/merc_locs.ssc
+END
+neptunemoons_locs.ssc
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/neptunemoons_locs.ssc
+END
+boundaries.dat
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/data/boundaries.dat
+END

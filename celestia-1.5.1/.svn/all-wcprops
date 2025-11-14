@@ -1,0 +1,239 @@
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1
+END
+ABOUT-NLS
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/ABOUT-NLS
+END
+TODO
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/TODO
+END
+INSTALL
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/INSTALL
+END
+acinclude.m4
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/acinclude.m4
+END
+COPYING
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/COPYING
+END
+devguide.txt
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/devguide.txt
+END
+subdirs
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/subdirs
+END
+TRANSLATORS
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/TRANSLATORS
+END
+splash.png
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/splash.png
+END
+aclocal.m4
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/aclocal.m4
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/install-sh
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/mkinstalldirs
+END
+makerelease.bat
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/makerelease.bat
+END
+celestia.iss
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/celestia.iss
+END
+demo.cel
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/demo.cel
+END
+coding-standards.html
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/coding-standards.html
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/ChangeLog
+END
+celestia.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/celestia.cfg
+END
+makedebug.bat
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/makedebug.bat
+END
+config.guess
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/config.guess
+END
+config.sub
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/config.sub
+END
+start.cel
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/start.cel
+END
+guide.cel
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/guide.cel
+END
+config.h.in
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/config.h.in
+END
+missing
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/missing
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/Makefile.am
+END
+NEWS
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/NEWS
+END
+controls.txt
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/controls.txt
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/configure
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/Makefile.in
+END
+celestia.sln
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/celestia.sln
+END
+AUTHORS
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/AUTHORS
+END
+configure.in
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/configure.in
+END
+depcomp
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/depcomp
+END
+celestia.vcproj
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/celestia.vcproj
+END
+CelestiaKeyAssignments.txt
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/CelestiaKeyAssignments.txt
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/README
+END
+KbdMouseJoyControls.txt
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/KbdMouseJoyControls.txt
+END
+celestia.mak
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/celestia.mak
+END

@@ -1,0 +1,1031 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine
+END
+dsoname.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsoname.h
+END
+scriptobject.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptobject.cpp
+END
+observer.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/observer.h
+END
+trajmanager.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/trajmanager.h
+END
+parseobject.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/parseobject.cpp
+END
+spiceorbit.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spiceorbit.cpp
+END
+execution.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/execution.cpp
+END
+shadermanager.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/shadermanager.h
+END
+opencluster.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/opencluster.h
+END
+spheremesh.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spheremesh.h
+END
+star.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/star.cpp
+END
+3dsmesh.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/3dsmesh.h
+END
+virtualtex.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/virtualtex.h
+END
+location.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/location.h
+END
+command.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/command.cpp
+END
+vertexlist.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vertexlist.h
+END
+multitexture.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/multitexture.h
+END
+marker.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/marker.cpp
+END
+samporient.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/samporient.cpp
+END
+overlay.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/overlay.cpp
+END
+render.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/render.h
+END
+orbit.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/orbit.h
+END
+simulation.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/simulation.h
+END
+frame.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/frame.cpp
+END
+texmanager.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/texmanager.cpp
+END
+dispmap.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dispmap.cpp
+END
+celestia.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/celestia.h
+END
+deepskyobj.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/deepskyobj.cpp
+END
+scriptobject.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptobject.h
+END
+renderglsl.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/renderglsl.cpp
+END
+console.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/console.cpp
+END
+model.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/model.h
+END
+samporbit.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/samporbit.h
+END
+glcontext.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glcontext.cpp
+END
+spiceorbit.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spiceorbit.h
+END
+location.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/location.cpp
+END
+execution.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/execution.h
+END
+regcombine.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/regcombine.cpp
+END
+starbrowser.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starbrowser.cpp
+END
+starname.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starname.h
+END
+vertexbuf.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vertexbuf.h
+END
+tokenizer.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/tokenizer.h
+END
+simulation.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/simulation.cpp
+END
+name.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/name.h
+END
+jpleph.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/jpleph.h
+END
+scriptrotation.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptrotation.h
+END
+rotationmanager.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rotationmanager.cpp
+END
+fragmentprog.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/fragmentprog.cpp
+END
+boundaries.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/boundaries.cpp
+END
+starcolors.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starcolors.cpp
+END
+surface.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/surface.h
+END
+texmanager.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/texmanager.h
+END
+samporbit.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/samporbit.cpp
+END
+model.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/model.cpp
+END
+deepskyobj.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/deepskyobj.h
+END
+texture.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/texture.h
+END
+lodspheremesh.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/lodspheremesh.h
+END
+vertexprog.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vertexprog.h
+END
+glcontext.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glcontext.h
+END
+constellation.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/constellation.h
+END
+glext.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glext.cpp
+END
+scriptrotation.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptrotation.cpp
+END
+image.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/image.h
+END
+dsodb.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsodb.cpp
+END
+astro.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/astro.h
+END
+fragmentprog.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/fragmentprog.h
+END
+texture.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/texture.cpp
+END
+boundaries.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/boundaries.h
+END
+starcolors.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starcolors.h
+END
+stellarclass.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/stellarclass.h
+END
+parser.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/parser.h
+END
+shadermanager.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/shadermanager.cpp
+END
+body.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/body.h
+END
+vsop87.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vsop87.cpp
+END
+vertexlist.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vertexlist.cpp
+END
+dds.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dds.cpp
+END
+command.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/command.h
+END
+lightenv.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/lightenv.h
+END
+octree.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/octree.h
+END
+asterism.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/asterism.cpp
+END
+glext.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glext.h
+END
+astro.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/astro.cpp
+END
+selection.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/selection.h
+END
+parser.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/parser.cpp
+END
+stellarclass.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/stellarclass.cpp
+END
+glshader.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glshader.h
+END
+frame.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/frame.h
+END
+catalogxref.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/catalogxref.cpp
+END
+dsodb.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsodb.h
+END
+rendcontext.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rendcontext.h
+END
+solarsysxml.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/solarsysxml.h
+END
+nebula.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/nebula.cpp
+END
+console.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/console.h
+END
+customorbit.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/customorbit.cpp
+END
+univcoord.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/univcoord.h
+END
+axisarrow.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/axisarrow.cpp
+END
+solarsys.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/solarsys.cpp
+END
+regcombine.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/regcombine.h
+END
+stardb.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/stardb.cpp
+END
+cmdparser.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/cmdparser.h
+END
+dsoname.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsoname.cpp
+END
+dsooctree.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsooctree.cpp
+END
+CGBuffer.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/CGBuffer.h
+END
+galaxy.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/galaxy.h
+END
+engine.mak
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/engine.mak
+END
+asterism.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/asterism.h
+END
+rotation.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rotation.cpp
+END
+rotationmanager.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rotationmanager.h
+END
+solarsysxml.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/solarsysxml.cpp
+END
+mesh.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/mesh.h
+END
+execenv.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/execenv.h
+END
+catalogxref.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/catalogxref.h
+END
+universe.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/universe.h
+END
+vertexprog.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vertexprog.cpp
+END
+parseobject.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/parseobject.h
+END
+3dsmesh.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/3dsmesh.cpp
+END
+univcoord.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/univcoord.cpp
+END
+scriptorbit.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptorbit.h
+END
+star.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/star.h
+END
+cmdparser.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/cmdparser.cpp
+END
+axisarrow.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/axisarrow.h
+END
+stardb.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/stardb.h
+END
+solarsys.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/solarsys.h
+END
+samporient.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/samporient.h
+END
+marker.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/marker.h
+END
+overlay.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/overlay.h
+END
+meshmanager.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/meshmanager.cpp
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/Makefile.am
+END
+dsooctree.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dsooctree.h
+END
+mesh.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/mesh.cpp
+END
+body.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/body.cpp
+END
+universe.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/universe.cpp
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/Makefile.in
+END
+dispmap.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/dispmap.h
+END
+rotation.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rotation.h
+END
+scriptorbit.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/scriptorbit.cpp
+END
+modelfile.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/modelfile.h
+END
+renderglsl.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/renderglsl.h
+END
+starname.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starname.cpp
+END
+tokenizer.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/tokenizer.cpp
+END
+vsop87.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vsop87.h
+END
+staroctree.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/staroctree.cpp
+END
+atmosphere.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/atmosphere.h
+END
+jpleph.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/jpleph.cpp
+END
+starbrowser.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/starbrowser.h
+END
+selection.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/selection.cpp
+END
+observer.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/observer.cpp
+END
+glshader.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/glshader.cpp
+END
+spiceinterface.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spiceinterface.h
+END
+trajmanager.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/trajmanager.cpp
+END
+meshmanager.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/meshmanager.h
+END
+rendcontext.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/rendcontext.cpp
+END
+celengine.dsp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/celengine.dsp
+END
+renderinfo.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/renderinfo.h
+END
+modelfile.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/modelfile.cpp
+END
+lodspheremesh.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/lodspheremesh.cpp
+END
+opencluster.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/opencluster.cpp
+END
+spheremesh.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spheremesh.cpp
+END
+vecgl.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/vecgl.h
+END
+virtualtex.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/virtualtex.cpp
+END
+gl.h
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/gl.h
+END
+nebula.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/nebula.h
+END
+multitexture.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/multitexture.cpp
+END
+constellation.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/constellation.cpp
+END
+render.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/render.cpp
+END
+orbit.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/orbit.cpp
+END
+customorbit.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/customorbit.h
+END
+staroctree.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/staroctree.h
+END
+image.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/image.cpp
+END
+spiceinterface.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/spiceinterface.cpp
+END
+galaxy.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/celengine/galaxy.cpp
+END

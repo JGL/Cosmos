@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere
+END
+scattersim.mak
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/scattersim.mak
+END
+titan.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/titan.cfg
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/Makefile
+END
+titan2.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/titan2.cfg
+END
+scattersim.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/scattersim.cpp
+END
+earth.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/earth.cfg
+END
+earth-thick.cfg
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/atmosphere/earth-thick.cfg
+END

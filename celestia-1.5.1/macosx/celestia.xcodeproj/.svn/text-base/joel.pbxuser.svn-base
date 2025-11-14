@@ -1,0 +1,781 @@
+// !$*UTF8*$!
+{
+	0C76BFCF08537EDB00D31A90 /* qtcapture.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1695}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 927}";
+		};
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Universal_Release;
+		activeExecutable = 5D844DEB0F59AD2D004A45F3 /* Celestia */;
+		activeTarget = E564302B07769C9000E2C4A3 /* Celestia */;
+		addToTargets = (
+			E564302B07769C9000E2C4A3 /* Celestia */,
+		);
+		breakpoints = (
+		);
+		codeSenseManager = 5D844EF50F59AD52004A45F3 /* Code sense */;
+		executables = (
+			5D844DEB0F59AD2D004A45F3 /* Celestia */,
+			5D844DEC0F59AD2D004A45F3 /* POConverter */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					856,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 257900994;
+			PBXWorkspaceStateSaveDate = 257900994;
+		};
+		perUserProjectItems = {
+			5D844F9F0F59B366004A45F3 /* PBXTextBookmark */ = 5D844F9F0F59B366004A45F3 /* PBXTextBookmark */;
+			5DAD13210F5EBC20007DCC13 /* PBXTextBookmark */ = 5DAD13210F5EBC20007DCC13 /* PBXTextBookmark */;
+			5DAD144B0F5F26FA007DCC13 /* PBXTextBookmark */ = 5DAD144B0F5F26FA007DCC13 /* PBXTextBookmark */;
+			5DAD14530F5F26FA007DCC13 /* PBXTextBookmark */ = 5DAD14530F5F26FA007DCC13 /* PBXTextBookmark */;
+			5DAD14570F5F26FA007DCC13 /* PBXTextBookmark */ = 5DAD14570F5F26FA007DCC13 /* PBXTextBookmark */;
+			5DAD14580F5F26FA007DCC13 /* PBXTextBookmark */ = 5DAD14580F5F26FA007DCC13 /* PBXTextBookmark */;
+			5DAD14660F5F31FE007DCC13 /* PBXTextBookmark */ = 5DAD14660F5F31FE007DCC13 /* PBXTextBookmark */;
+			5DAD14680F5F31FE007DCC13 /* PBXTextBookmark */ = 5DAD14680F5F31FE007DCC13 /* PBXTextBookmark */;
+			5DAD146B0F5F31FE007DCC13 /* PBXTextBookmark */ = 5DAD146B0F5F31FE007DCC13 /* PBXTextBookmark */;
+			5DAD14720F5F31FE007DCC13 /* PBXTextBookmark */ = 5DAD14720F5F31FE007DCC13 /* PBXTextBookmark */;
+			5DB554C50F5F580700A22499 /* PBXTextBookmark */ = 5DB554C50F5F580700A22499 /* PBXTextBookmark */;
+			5DB554C60F5F580700A22499 /* PBXTextBookmark */ = 5DB554C60F5F580700A22499 /* PBXTextBookmark */;
+			5DB554C70F5F580700A22499 /* PBXTextBookmark */ = 5DB554C70F5F580700A22499 /* PBXTextBookmark */;
+			5DB554C80F5F580700A22499 /* PBXTextBookmark */ = 5DB554C80F5F580700A22499 /* PBXTextBookmark */;
+			5DB554C90F5F580700A22499 /* PBXTextBookmark */ = 5DB554C90F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CA0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CA0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CB0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CB0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CC0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CC0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CD0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CD0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CE0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CE0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554CF0F5F580700A22499 /* PBXTextBookmark */ = 5DB554CF0F5F580700A22499 /* PBXTextBookmark */;
+			5DB554D00F5F580700A22499 /* PBXTextBookmark */ = 5DB554D00F5F580700A22499 /* PBXTextBookmark */;
+			5DB554D10F5F580700A22499 /* PBXTextBookmark */ = 5DB554D10F5F580700A22499 /* PBXTextBookmark */;
+			5DB554D30F5F58DF00A22499 /* PBXTextBookmark */ = 5DB554D30F5F58DF00A22499 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 5D844EF40F59AD52004A45F3 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	29B97316FDCFA39411CA2CEA /* main.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 759}";
+		};
+	};
+	5D844DEB0F59AD2D004A45F3 /* Celestia */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = Celestia;
+		savedGlobals = {
+		};
+		sourceDirectories = (
+		);
+	};
+	5D844DEC0F59AD2D004A45F3 /* POConverter */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = POConverter;
+		sourceDirectories = (
+		);
+	};
+	5D844EF40F59AD52004A45F3 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+	};
+	5D844EF50F59AD52004A45F3 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	5D844F9F0F59B366004A45F3 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 52";
+		rLen = 22;
+		rLoc = 1503;
+		rType = 0;
+		vrLen = 1276;
+		vrLoc = 982;
+	};
+	5DAD13210F5EBC20007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = E56431450776D52D00E2C4A3 /* celx.cpp */;
+		name = "celx.cpp: 811";
+		rLen = 79;
+		rLoc = 23165;
+		rType = 0;
+		vrLen = 1380;
+		vrLoc = 23460;
+	};
+	5DAD14200F5F04F9007DCC13 /* randstar4WithLotsOfPauses.celx */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = text;
+		name = randstar4WithLotsOfPauses.celx;
+		path = "/Users/joel/Library/Application Support/CelestiaResources/scripts/randstar4WithLotsOfPauses.celx";
+		sourceTree = "<absolute>";
+	};
+	5DAD144B0F5F26FA007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = E56431450776D52D00E2C4A3 /* celx.cpp */;
+		name = "celx.cpp: 806";
+		rLen = 0;
+		rLoc = 23092;
+		rType = 0;
+		vrLen = 1356;
+		vrLoc = 8278;
+	};
+	5DAD14530F5F26FA007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCC02959A17014901DC /* render.cpp */;
+		name = "render.cpp: 2103";
+		rLen = 180;
+		rLoc = 67046;
+		rType = 0;
+		vrLen = 1634;
+		vrLoc = 66340;
+	};
+	5DAD14570F5F26FA007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCF02959A17014901DC /* simulation.cpp */;
+		name = "simulation.cpp: 265";
+		rLen = 5;
+		rLoc = 5655;
+		rType = 0;
+		vrLen = 1249;
+		vrLoc = 5002;
+	};
+	5DAD14580F5F26FA007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DC602959A17014901DC /* observer.cpp */;
+		name = "observer.cpp: 828";
+		rLen = 0;
+		rLoc = 26413;
+		rType = 0;
+		vrLen = 1985;
+		vrLoc = 32746;
+	};
+	5DAD14660F5F31FE007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5DAD14200F5F04F9007DCC13 /* randstar4WithLotsOfPauses.celx */;
+		name = "randstar4WithLotsOfPauses.celx: 19";
+		rLen = 0;
+		rLoc = 497;
+		rType = 0;
+		vrLen = 980;
+		vrLoc = 0;
+	};
+	5DAD14680F5F31FE007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DF502959A17014901DC /* observer.h */;
+		name = "observer.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1565;
+		vrLoc = 4057;
+	};
+	5DAD146B0F5F31FE007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5DAD14200F5F04F9007DCC13 /* randstar4WithLotsOfPauses.celx */;
+		name = "randstar4WithLotsOfPauses.celx: 11";
+		rLen = 0;
+		rLoc = 230;
+		rType = 0;
+		vrLen = 980;
+		vrLoc = 0;
+	};
+	5DAD14720F5F31FE007DCC13 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DF502959A17014901DC /* observer.h */;
+		name = "observer.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1565;
+		vrLoc = 4057;
+	};
+	5DB554C50F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DC602959A17014901DC /* observer.cpp */;
+		name = "observer.cpp: 239";
+		rLen = 45;
+		rLoc = 5440;
+		rType = 0;
+		vrLen = 1533;
+		vrLoc = 4631;
+	};
+	5DB554C60F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCF02959A17014901DC /* simulation.cpp */;
+		name = "simulation.cpp: 265";
+		rLen = 5;
+		rLoc = 5655;
+		rType = 0;
+		vrLen = 1189;
+		vrLoc = 5062;
+	};
+	5DB554C70F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6E0C02959A17014901DC /* universe.h */;
+		name = "universe.h: 140";
+		rLen = 0;
+		rLoc = 4824;
+		rType = 0;
+		vrLen = 1471;
+		vrLoc = 3380;
+	};
+	5DB554C80F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DDC02959A17014901DC /* universe.cpp */;
+		name = "universe.cpp: 39";
+		rLen = 0;
+		rLoc = 917;
+		rType = 0;
+		vrLen = 849;
+		vrLoc = 398;
+	};
+	5DB554C90F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCC02959A17014901DC /* render.cpp */;
+		name = "render.cpp: 2304";
+		rLen = 0;
+		rLoc = 74644;
+		rType = 0;
+		vrLen = 1689;
+		vrLoc = 73839;
+	};
+	5DB554CA0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 2502";
+		rLen = 0;
+		rLoc = 72846;
+		rType = 0;
+		vrLen = 1361;
+		vrLoc = 71994;
+	};
+	5DB554CB0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DC602959A17014901DC /* observer.cpp */;
+		name = "observer.cpp: 239";
+		rLen = 45;
+		rLoc = 5440;
+		rType = 0;
+		vrLen = 1533;
+		vrLoc = 4631;
+	};
+	5DB554CC0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCC02959A17014901DC /* render.cpp */;
+		name = "render.cpp: 2302";
+		rLen = 0;
+		rLoc = 74701;
+		rType = 0;
+		vrLen = 1714;
+		vrLoc = 74063;
+	};
+	5DB554CD0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCF02959A17014901DC /* simulation.cpp */;
+		name = "simulation.cpp: 265";
+		rLen = 5;
+		rLoc = 5655;
+		rType = 0;
+		vrLen = 1189;
+		vrLoc = 5062;
+	};
+	5DB554CE0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DDC02959A17014901DC /* universe.cpp */;
+		name = "universe.cpp: 37";
+		rLen = 3;
+		rLoc = 864;
+		rType = 0;
+		vrLen = 777;
+		vrLoc = 458;
+	};
+	5DB554CF0F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6E0C02959A17014901DC /* universe.h */;
+		name = "universe.h: 140";
+		rLen = 0;
+		rLoc = 4824;
+		rType = 0;
+		vrLen = 1471;
+		vrLoc = 3380;
+	};
+	5DB554D00F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DDC02959A17014901DC /* universe.cpp */;
+		name = "universe.cpp: 39";
+		rLen = 0;
+		rLoc = 917;
+		rType = 0;
+		vrLen = 849;
+		vrLoc = 398;
+	};
+	5DB554D10F5F580700A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6DCC02959A17014901DC /* render.cpp */;
+		name = "render.cpp: 2304";
+		rLen = 0;
+		rLoc = 74644;
+		rType = 0;
+		vrLen = 1689;
+		vrLoc = 73839;
+	};
+	5DB554D30F5F58DF00A22499 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 2501";
+		rLen = 0;
+		rLoc = 72821;
+		rType = 0;
+		vrLen = 1331;
+		vrLoc = 71994;
+	};
+	5DE898310F59C1F000221688 /* NetworkingUtils.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 2011}";
+		};
+	};
+	5DE898320F59C1F000221688 /* PacketListener.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1752}";
+		};
+	};
+	5DE898340F59C1F000221688 /* NetworkingUtils.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 825}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1824}";
+		};
+	};
+	5DE898350F59C1F000221688 /* UdpSocket.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 8263}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1810}";
+		};
+	};
+	5DE898370F59C1F000221688 /* UdpSocket.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2385}}";
+			sepNavSelRange = "{2851, 0}";
+			sepNavVisRange = "{4073, 1487}";
+		};
+	};
+	5DE8983C0F59C1F000221688 /* MessageMappingOscPacketListener.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1095}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{1087, 1600}";
+		};
+	};
+	5DE8983D0F59C1F000221688 /* OscException.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 840}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 2007}";
+		};
+	};
+	5DE8983F0F59C1F000221688 /* OscOutboundPacketStream.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 9285}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1809}";
+		};
+	};
+	5DE898400F59C1F000221688 /* OscOutboundPacketStream.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2115}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1964}";
+		};
+	};
+	5DE898410F59C1F000221688 /* OscPacketListener.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {720, 1020}}";
+			sepNavSelRange = "{1451, 14}";
+			sepNavVisRange = "{1160, 432}";
+		};
+	};
+	5DE898420F59C1F000221688 /* OscPrintReceivedElements.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3465}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1862}";
+		};
+	};
+	5DE898430F59C1F000221688 /* OscPrintReceivedElements.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 2063}";
+		};
+	};
+	5DE898440F59C1F000221688 /* OscReceivedElements.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 10365}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1906}";
+		};
+	};
+	5DE898450F59C1F000221688 /* OscReceivedElements.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 6990}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1912}";
+		};
+	};
+	5DE89A300F59F70F00221688 /* ofxOsc.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 200}";
+		};
+	};
+	5DE89A310F59F70F00221688 /* ofxOscArg.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1635}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{902, 1018}";
+		};
+	};
+	5DE89A320F59F70F00221688 /* ofxOscMessage.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2010}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 753}";
+		};
+	};
+	5DE89A330F59F70F00221688 /* ofxOscMessage.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 870}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{85, 1439}";
+		};
+	};
+	5DE89A340F59F70F00221688 /* ofxOscReceiver.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2040}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{1950, 908}";
+		};
+	};
+	5DE89A350F59F70F00221688 /* ofxOscReceiver.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1005}}";
+			sepNavSelRange = "{1086, 0}";
+			sepNavVisRange = "{0, 1141}";
+		};
+	};
+	E5323E3C0C05E84400401D3B /* lua.hpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {709, 645}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 191}";
+		};
+	};
+	E564302B07769C9000E2C4A3 /* Celestia */ = {
+		activeExec = 0;
+		executables = (
+			5D844DEB0F59AD2D004A45F3 /* Celestia */,
+		);
+	};
+	E56431450776D52D00E2C4A3 /* celx.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {894, 98430}}";
+			sepNavSelRange = "{26419, 0}";
+			sepNavVisRange = "{25820, 327}";
+		};
+	};
+	E56431460776D52D00E2C4A3 /* celx.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1530}}";
+			sepNavSelRange = "{1295, 14}";
+			sepNavVisRange = "{754, 1380}";
+		};
+	};
+	E5A994700B1482FE009F40FA /* scriptrotation.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 765}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1301}";
+		};
+	};
+	E5A994710B1482FE009F40FA /* scriptrotation.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3540}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1434}";
+		};
+	};
+	E5A994720B1482FE009F40FA /* scriptobject.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 765}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1207}";
+		};
+	};
+	E5B48EB70C22065E00C6FBD7 /* MacInputWatcher.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 632}";
+		};
+	};
+	E5B48EB80C22065E00C6FBD7 /* MacInputWatcher.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3165}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1187}";
+		};
+	};
+	E5CC202809AA823400CFFF2C /* POConverter */ = {
+		activeExec = 0;
+		executables = (
+			5D844DEC0F59AD2D004A45F3 /* POConverter */,
+		);
+	};
+	E5D3E6530D1EA18A00214838 /* axisarrow.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3360}}";
+			sepNavSelRange = "{815, 0}";
+			sepNavVisRange = "{0, 1405}";
+		};
+	};
+	E5D3E6540D1EA18A00214838 /* axisarrow.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 750}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 696}";
+		};
+	};
+	F51C6D590295987B014901DC /* color.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2070}}";
+			sepNavSelRange = "{645, 15}";
+			sepNavVisRange = "{16, 1198}";
+		};
+	};
+	F51C6D5A0295987B014901DC /* color.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 1455}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1128}";
+		};
+	};
+	F51C6D660295987B014901DC /* util.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 915}}";
+			sepNavSelRange = "{751, 0}";
+			sepNavVisRange = "{0, 1370}";
+		};
+	};
+	F51C6D8B02959960014901DC /* celestiacore.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1100, 74685}}";
+			sepNavSelRange = "{72821, 0}";
+			sepNavVisRange = "{71994, 1331}";
+		};
+	};
+	F51C6D8C02959960014901DC /* configfile.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 5415}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1401}";
+		};
+	};
+	F51C6D8E02959960014901DC /* favorites.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3030}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1607}";
+		};
+	};
+	F51C6D9A02959960014901DC /* celestiacore.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1132, 7275}}";
+			sepNavSelRange = "{447, 23}";
+			sepNavVisRange = "{0, 1265}";
+		};
+	};
+	F51C6DBB02959A17014901DC /* command.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1169, 11563}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 467}";
+		};
+	};
+	F51C6DC102959A17014901DC /* galaxy.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1140, 9810}}";
+			sepNavSelRange = "{17718, 0}";
+			sepNavVisRange = "{17694, 1594}";
+			sepNavWindowFrame = "{{38, 95}, {1185, 757}}";
+		};
+	};
+	F51C6DC602959A17014901DC /* observer.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 20775}}";
+			sepNavSelRange = "{5440, 45}";
+			sepNavVisRange = "{4631, 1533}";
+		};
+	};
+	F51C6DCC02959A17014901DC /* render.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 138490}}";
+			sepNavSelRange = "{74644, 0}";
+			sepNavVisRange = "{74063, 1612}";
+			sepNavWindowFrame = "{{38, 95}, {1185, 757}}";
+		};
+	};
+	F51C6DCF02959A17014901DC /* simulation.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 8430}}";
+			sepNavSelRange = "{5655, 5}";
+			sepNavVisRange = "{5062, 1189}";
+			sepNavWindowFrame = "{{15, 116}, {1185, 757}}";
+		};
+	};
+	F51C6DD302959A17014901DC /* star.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {894, 16680}}";
+			sepNavSelRange = "{23720, 6}";
+			sepNavVisRange = "{23451, 549}";
+		};
+	};
+	F51C6DDC02959A17014901DC /* universe.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {894, 19695}}";
+			sepNavSelRange = "{864, 3}";
+			sepNavVisRange = "{639, 282}";
+			sepNavWindowFrame = "{{38, 95}, {1185, 757}}";
+		};
+	};
+	F51C6DDD02959A17014901DC /* vertexlist.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 4815}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1251}";
+		};
+	};
+	F51C6DF502959A17014901DC /* observer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 3345}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{4057, 1565}";
+		};
+	};
+	F51C6DFB02959A17014901DC /* render.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 10365}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{5676, 1278}";
+		};
+	};
+	F51C6DFE02959A17014901DC /* simulation.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2040}}";
+			sepNavSelRange = "{3922, 0}";
+			sepNavVisRange = "{2788, 1174}";
+		};
+	};
+	F51C6E0C02959A17014901DC /* universe.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2160}}";
+			sepNavSelRange = "{4824, 0}";
+			sepNavVisRange = "{3380, 1471}";
+		};
+	};
+	F51FB0E102AF0C820100020A /* CelestiaAppCore.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1012, 10305}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 574}";
+		};
+	};
+	F53036BB03D908CE01000002 /* url.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1169, 8310}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{127, 882}";
+		};
+	};
+	F55F042702B1596A0100020A /* CelestiaFavorite.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1012, 4800}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{1967, 805}";
+		};
+	};
+	F58102A502B3269F0100020A /* CelestiaGalaxy.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1169, 1470}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 342}";
+		};
+	};
+}

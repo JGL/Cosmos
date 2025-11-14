@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/scripts
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/scripts/Makefile.am
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/scripts/Makefile.in
+END
+mark-lg.celx
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/scripts/mark-lg.celx
+END
+z-dist.celx
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/scripts/z-dist.celx
+END

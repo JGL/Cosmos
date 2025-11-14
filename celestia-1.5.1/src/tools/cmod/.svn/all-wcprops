@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod
+END
+3dstocmod.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/3dstocmod.cpp
+END
+cmodtangent.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/cmodtangent.cpp
+END
+txt2cmod.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/txt2cmod.cpp
+END
+cmodsphere.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/cmodsphere.cpp
+END
+cmodtools.mak
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/cmodtools.mak
+END
+cmodfix.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/cmodfix.cpp
+END
+readme.txt
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/readme.txt
+END
+cmodtools-readme.txt
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/cmodtools-readme.txt
+END
+xtocmod.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/src/tools/cmod/xtocmod.cpp
+END

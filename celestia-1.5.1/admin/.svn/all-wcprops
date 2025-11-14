@@ -1,0 +1,173 @@
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin
+END
+Makefile.common
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/Makefile.common
+END
+cvs.sh
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/cvs.sh
+END
+configure.in.min
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/configure.in.min
+END
+nmcheck
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/nmcheck
+END
+missing
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/missing
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/Makefile.am
+END
+acinclude.m4.in
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/acinclude.m4.in
+END
+ylwrap
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/ylwrap
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/install-sh
+END
+configure.in.bot.end
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/configure.in.bot.end
+END
+Doxyfile.am
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/Doxyfile.am
+END
+config.pl
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/config.pl
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/mkinstalldirs
+END
+Doxyfile.global
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/Doxyfile.global
+END
+config.rpath
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/config.rpath
+END
+conf.change.pl
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/conf.change.pl
+END
+cvs-clean.pl
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/cvs-clean.pl
+END
+depcomp
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/depcomp
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/ChangeLog
+END
+libtool.m4.in
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/libtool.m4.in
+END
+compile
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/compile
+END
+bcheck.pl
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/bcheck.pl
+END
+config.guess
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/config.guess
+END
+debianrules
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/debianrules
+END
+ltmain.sh
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/ltmain.sh
+END
+detect-autoconf.sh
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/detect-autoconf.sh
+END
+config.sub
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/config.sub
+END
+am_edit
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/admin/am_edit
+END

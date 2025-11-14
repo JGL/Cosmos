@@ -1,0 +1,725 @@
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx
+END
+CelestiaGalaxy_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaGalaxy_PrivateAPI.h
+END
+CelestiaStar.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaStar.h
+END
+BrowserItem.mm
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/BrowserItem.mm
+END
+main.m
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/main.m
+END
+FullScreenWindow.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FullScreenWindow.h
+END
+pngconf.h
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/pngconf.h
+END
+CelestiaUniverse.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniverse.mm
+END
+CelestiaUniversalCoord_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniversalCoord_PrivateAPI.h
+END
+CelestiaController.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaController.h
+END
+NSArray_Extensions.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSArray_Extensions.h
+END
+celestia.icns
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/celestia.icns
+END
+MacInputWatcher.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/MacInputWatcher.h
+END
+FullScreenWindow.m
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FullScreenWindow.m
+END
+CelestiaSelection.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSelection.h
+END
+CelestiaController.m
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaController.m
+END
+CelestiaAppCore.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaAppCore.h
+END
+NSArray_Extensions.m
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSArray_Extensions.m
+END
+CelestiaStar_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaStar_PrivateAPI.h
+END
+MacDirectory.mm
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/MacDirectory.mm
+END
+CelestiaFavorite.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaFavorite.mm
+END
+TextWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/TextWindowController.h
+END
+MacInputWatcher.mm
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/MacInputWatcher.mm
+END
+CelestiaGalaxy.mm
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaGalaxy.mm
+END
+CGLInfo.h
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CGLInfo.h
+END
+CelestiaSimulation_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSimulation_PrivateAPI.h
+END
+CelestiaSelection_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSelection_PrivateAPI.h
+END
+Menu_Extensions.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Menu_Extensions.h
+END
+CelestiaObserver_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaObserver_PrivateAPI.h
+END
+TextWindowController.m
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/TextWindowController.m
+END
+CGLInfo.m
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CGLInfo.m
+END
+luaconf.h
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/luaconf.h
+END
+FavoriteInfoWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FavoriteInfoWindowController.h
+END
+CelestiaAppCore_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaAppCore_PrivateAPI.h
+END
+Menu_Extensions.m
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Menu_Extensions.m
+END
+CelestiaFavorite.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaFavorite.h
+END
+SplashScreen.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SplashScreen.h
+END
+NSOutlineView_Extensions.h
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSOutlineView_Extensions.h
+END
+CelestiaUniversalCoord.mm
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniversalCoord.mm
+END
+FavoriteInfoWindowController.m
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FavoriteInfoWindowController.m
+END
+CelestiaUniverse_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniverse_PrivateAPI.h
+END
+NSString_ObjCPlusPlus.mm
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSString_ObjCPlusPlus.mm
+END
+CelestiaVector.mm
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaVector.mm
+END
+NSOutlineView_Extensions.m
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSOutlineView_Extensions.m
+END
+SplashScreen.m
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SplashScreen.m
+END
+CelestiaRenderer.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaRenderer.mm
+END
+GotoWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/GotoWindowController.h
+END
+MyTree.h
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/MyTree.h
+END
+CelestiaStar.mm
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaStar.mm
+END
+POSupport.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/POSupport.cpp
+END
+CelestiaBody.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaBody.h
+END
+qtcapture.h
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/qtcapture.h
+END
+CelestiaUniversalCoord.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniversalCoord.h
+END
+GotoWindowController.m
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/GotoWindowController.m
+END
+MyTree.m
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/MyTree.m
+END
+Astro.mm
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Astro.mm
+END
+FavoritesDrawerController.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FavoritesDrawerController.h
+END
+POConverter.m
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/POConverter.m
+END
+BrowserWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/BrowserWindowController.h
+END
+ContextOutlineView.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ContextOutlineView.h
+END
+FavoritesDrawerController.m
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/FavoritesDrawerController.m
+END
+CelestiaSelection.mm
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSelection.mm
+END
+README for Mac OS X.rtf
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/README%20for%20Mac%20OS%20X.rtf
+END
+CelestiaObserver.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaObserver.mm
+END
+png.h
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/png.h
+END
+ContextOutlineView.m
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ContextOutlineView.m
+END
+CelestiaAppCore.mm
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaAppCore.mm
+END
+CelestiaDestination.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaDestination.h
+END
+CelestiaBody_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaBody_PrivateAPI.h
+END
+ScriptsController.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ScriptsController.h
+END
+CelestiaDSO.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaDSO.h
+END
+CelestiaVector_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaVector_PrivateAPI.h
+END
+CelestiaObserver.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaObserver.h
+END
+EclipseFinderController.mm
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/EclipseFinderController.mm
+END
+RenderPanelController.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/RenderPanelController.h
+END
+qtcapture.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/qtcapture.cpp
+END
+CelestiaRenderer_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaRenderer_PrivateAPI.h
+END
+SetTimeWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SetTimeWindowController.h
+END
+RenderPanelController.m
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/RenderPanelController.m
+END
+lualib.h
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/lualib.h
+END
+CelestiaSettings.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSettings.h
+END
+POSupport.h
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/POSupport.h
+END
+SetTimeWindowController.m
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SetTimeWindowController.m
+END
+CelestiaVector.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaVector.h
+END
+Astro_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Astro_PrivateAPI.h
+END
+NSString_ObjCPlusPlus.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/NSString_ObjCPlusPlus.h
+END
+CelestiaDestination_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaDestination_PrivateAPI.h
+END
+POSupport.m
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/POSupport.m
+END
+CelestiaRenderer.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaRenderer.h
+END
+lua.h
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/lua.h
+END
+CelestiaLocation.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaLocation.h
+END
+SplashWindowController.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SplashWindowController.h
+END
+vp_patch.sh
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/vp_patch.sh
+END
+Astro.h
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Astro.h
+END
+CelestiaBody.mm
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaBody.mm
+END
+CelestiaOpenGLView.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaOpenGLView.h
+END
+SplashWindowController.m
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/SplashWindowController.m
+END
+CelestiaSettings.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSettings.mm
+END
+CelestiaOpenGLView.m
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaOpenGLView.m
+END
+CelestiaSimulation.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSimulation.h
+END
+Info.plist
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Info.plist
+END
+CelestiaGalaxy.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaGalaxy.h
+END
+lauxlib.h
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/lauxlib.h
+END
+BrowserWindowController.mm
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/BrowserWindowController.mm
+END
+BrowserItem.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/BrowserItem.h
+END
+caution.tiff
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/caution.tiff
+END
+CelestiaLocation.mm
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaLocation.mm
+END
+CelestiaUniverse.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaUniverse.h
+END
+ImageAndTextCell.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ImageAndTextCell.h
+END
+defaults.plist
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/defaults.plist
+END
+CelestiaFavorites.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaFavorites.h
+END
+CelestiaDestination.mm
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaDestination.mm
+END
+Util.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/Util.h
+END
+ScriptsController.mm
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ScriptsController.mm
+END
+CelestiaFavorite_PrivateAPI.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaFavorite_PrivateAPI.h
+END
+ImageAndTextCell.m
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/ImageAndTextCell.m
+END
+CelestiaSimulation.mm
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaSimulation.mm
+END
+EclipseFinderController.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/EclipseFinderController.h
+END
+CelestiaFavorites.m
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaFavorites.m
+END
+lua.hpp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/lua.hpp
+END
+CelestiaDSO.mm
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/CelestiaDSO.mm
+END

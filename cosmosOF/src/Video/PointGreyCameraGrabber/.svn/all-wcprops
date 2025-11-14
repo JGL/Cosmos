@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber
+END
+APointGreyGrabberFramerateHelper.h
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberFramerateHelper.h
+END
+APointGreyGrabberFeatureHelper.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberFeatureHelper.cpp
+END
+APointGreyGrabberFeatures.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberFeatures.cpp
+END
+APointGreyGrabberVideoFormatHelper.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberVideoFormatHelper.cpp
+END
+APointGreyGrabber.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabber.cpp
+END
+APointGreyGrabberFeatureHelper.h
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberFeatureHelper.h
+END
+APointGreyGrabber.h
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabber.h
+END
+APointGreyGrabberVideoFormatHelper.h
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberVideoFormatHelper.h
+END
+APointGreyGrabberFramerateHelper.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/PointGreyCameraGrabber/APointGreyGrabberFramerateHelper.cpp
+END

@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/10/trunk/cosmos/cosmosOF/src/Utils
+END
+Texture.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/Texture.h
+END
+textfileReader.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/textfileReader.cpp
+END
+extratypes.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/extratypes.cpp
+END
+TGATextureLoader.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/TGATextureLoader.h
+END
+ACamera.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/ACamera.cpp
+END
+ofRelatedUtils.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/ofRelatedUtils.h
+END
+FrameRateCounter.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/FrameRateCounter.h
+END
+textfileReader.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/textfileReader.h
+END
+AOpenGLVideoTexture.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/AOpenGLVideoTexture.cpp
+END
+ACamera.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/ACamera.h
+END
+zap.h
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/zap.h
+END
+AOpenGLVideoTexture.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/AOpenGLVideoTexture.h
+END
+TGATextureLoader.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/TGATextureLoader.cpp
+END
+CrossPlatformTimer.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Utils/CrossPlatformTimer.h
+END

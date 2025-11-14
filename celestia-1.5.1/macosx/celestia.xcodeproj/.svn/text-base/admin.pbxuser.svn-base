@@ -1,0 +1,256 @@
+// !$*UTF8*$!
+{
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeArchitecture = i386;
+		activeBuildConfigurationName = Universal_Release;
+		activeExecutable = 84D63BC60F5FEFA400D00333 /* Celestia */;
+		activeTarget = E564302B07769C9000E2C4A3 /* Celestia */;
+		codeSenseManager = 84D63CD70F5FEFC700D00333 /* Code sense */;
+		executables = (
+			84D63BC60F5FEFA400D00333 /* Celestia */,
+			84D63BC70F5FEFA400D00333 /* POConverter */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					577,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 257969952;
+			PBXWorkspaceStateSaveDate = 257969952;
+		};
+		perUserProjectItems = {
+			84891EC80F604F0300333119 /* PBXTextBookmark */ = 84891EC80F604F0300333119 /* PBXTextBookmark */;
+			84891ED90F604F8D00333119 /* PBXTextBookmark */ = 84891ED90F604F8D00333119 /* PBXTextBookmark */;
+			84D63D530F601C3200D00333 /* PBXTextBookmark */ = 84D63D530F601C3200D00333 /* PBXTextBookmark */;
+			84D63D550F601C3200D00333 /* PBXTextBookmark */ = 84D63D550F601C3200D00333 /* PBXTextBookmark */;
+			84D63D570F601C3200D00333 /* PBXTextBookmark */ = 84D63D570F601C3200D00333 /* PBXTextBookmark */;
+			84D63D590F601C3200D00333 /* PBXTextBookmark */ = 84D63D590F601C3200D00333 /* PBXTextBookmark */;
+			84D63D5A0F601C3200D00333 /* PBXTextBookmark */ = 84D63D5A0F601C3200D00333 /* PBXTextBookmark */;
+			84D63D5D0F601C3200D00333 /* PBXTextBookmark */ = 84D63D5D0F601C3200D00333 /* PBXTextBookmark */;
+			84D63D600F601C3200D00333 /* PBXTextBookmark */ = 84D63D600F601C3200D00333 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 84D63CD60F5FEFC700D00333 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	84891EC80F604F0300333119 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 2423";
+		rLen = 0;
+		rLoc = 70628;
+		rType = 0;
+		vrLen = 1402;
+		vrLoc = 70935;
+	};
+	84891ED90F604F8D00333119 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 2504";
+		rLen = 0;
+		rLoc = 72946;
+		rType = 0;
+		vrLen = 1012;
+		vrLoc = 78182;
+	};
+	84D63BC60F5FEFA400D00333 /* Celestia */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = Celestia;
+		sourceDirectories = (
+		);
+	};
+	84D63BC70F5FEFA400D00333 /* POConverter */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = POConverter;
+		sourceDirectories = (
+		);
+	};
+	84D63CD60F5FEFC700D00333 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+	};
+	84D63CD70F5FEFC700D00333 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	84D63D530F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 84D63D540F601C3200D00333 /* randstar4WithLotsOfPauses.celx */;
+		name = "randstar4WithLotsOfPauses.celx: 3";
+		rLen = 2;
+		rLoc = 81;
+		rType = 0;
+		vrLen = 980;
+		vrLoc = 0;
+	};
+	84D63D540F601C3200D00333 /* randstar4WithLotsOfPauses.celx */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = text;
+		name = randstar4WithLotsOfPauses.celx;
+		path = "/Users/admin/Library/Application Support/CelestiaResources/scripts/randstar4WithLotsOfPauses.celx";
+		sourceTree = "<absolute>";
+	};
+	84D63D550F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 84D63D560F601C3200D00333 /* showScript.celx */;
+		name = "showScript.celx: 3";
+		rLen = 0;
+		rLoc = 83;
+		rType = 0;
+		vrLen = 734;
+		vrLoc = 0;
+	};
+	84D63D560F601C3200D00333 /* showScript.celx */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = text;
+		name = showScript.celx;
+		path = "/Users/admin/Library/Application Support/CelestiaResources/scripts/showScript.celx";
+		sourceTree = "<absolute>";
+	};
+	84D63D570F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D9A02959960014901DC /* celestiacore.h */;
+		name = "celestiacore.h: 26";
+		rLen = 0;
+		rLoc = 892;
+		rType = 0;
+		vrLen = 1692;
+		vrLoc = 8802;
+	};
+	84D63D590F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D9A02959960014901DC /* celestiacore.h */;
+		name = "celestiacore.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 966;
+		vrLoc = 0;
+	};
+	84D63D5A0F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = F51C6D8B02959960014901DC /* celestiacore.cpp */;
+		name = "celestiacore.cpp: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 2364;
+		vrLoc = 0;
+	};
+	84D63D5D0F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 84D63D5E0F601C3200D00333 /* randstar4WithLotsOfPauses.celx */;
+		name = "randstar4WithLotsOfPauses.celx: 3";
+		rLen = 2;
+		rLoc = 81;
+		rType = 0;
+		vrLen = 980;
+		vrLoc = 0;
+	};
+	84D63D5E0F601C3200D00333 /* randstar4WithLotsOfPauses.celx */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = text;
+		name = randstar4WithLotsOfPauses.celx;
+		path = "/Users/admin/Library/Application Support/CelestiaResources/scripts/randstar4WithLotsOfPauses.celx";
+		sourceTree = "<absolute>";
+	};
+	84D63D600F601C3200D00333 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 84D63D610F601C3200D00333 /* showScript.celx */;
+		name = "showScript.celx: 3";
+		rLen = 0;
+		rLoc = 83;
+		rType = 0;
+		vrLen = 734;
+		vrLoc = 0;
+	};
+	84D63D610F601C3200D00333 /* showScript.celx */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = text;
+		name = showScript.celx;
+		path = "/Users/admin/Library/Application Support/CelestiaResources/scripts/showScript.celx";
+		sourceTree = "<absolute>";
+	};
+	E564302B07769C9000E2C4A3 /* Celestia */ = {
+		activeExec = 0;
+		executables = (
+			84D63BC60F5FEFA400D00333 /* Celestia */,
+		);
+	};
+	E5CC202809AA823400CFFF2C /* POConverter */ = {
+		activeExec = 0;
+		executables = (
+			84D63BC70F5FEFA400D00333 /* POConverter */,
+		);
+	};
+	F51C6D8B02959960014901DC /* celestiacore.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {755, 70238}}";
+			sepNavSelRange = "{72946, 0}";
+			sepNavVisRange = "{78182, 1012}";
+		};
+	};
+	F51C6D9A02959960014901DC /* celestiacore.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1651, 6776}}";
+			sepNavSelRange = "{892, 0}";
+			sepNavVisRange = "{8802, 1692}";
+		};
+	};
+}

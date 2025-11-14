@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/ip/posix
+END
+NetworkingUtils.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/ip/posix/NetworkingUtils.cpp
+END
+UdpSocket.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/macosx/oscpack/ip/posix/UdpSocket.cpp
+END

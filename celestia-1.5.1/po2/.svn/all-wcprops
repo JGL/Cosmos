@@ -1,0 +1,251 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2
+END
+pt.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/pt.gmo
+END
+sv.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/sv.po
+END
+bg.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/bg.po
+END
+de.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/de.po
+END
+ja.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ja.po
+END
+ru.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ru.gmo
+END
+Makevars
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/Makevars
+END
+celestia_constellations.pot
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/celestia_constellations.pot
+END
+zh_CN.po
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/zh_CN.po
+END
+zh_CN.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/zh_CN.gmo
+END
+en.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/en.gmo
+END
+ar.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ar.gmo
+END
+es.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/es.po
+END
+remove-potcdate.sin
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/remove-potcdate.sin
+END
+ko.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ko.po
+END
+Makefile.in.in
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/Makefile.in.in
+END
+es.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/es.gmo
+END
+hu.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/hu.po
+END
+ko.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ko.gmo
+END
+POTFILES.in
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/POTFILES.in
+END
+uk.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/uk.po
+END
+it.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/it.gmo
+END
+uk.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/uk.gmo
+END
+ru.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ru.po
+END
+bg.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/bg.gmo
+END
+sv.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/sv.gmo
+END
+de.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/de.gmo
+END
+ja.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ja.gmo
+END
+en.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/en.po
+END
+ar.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/ar.po
+END
+fr.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/fr.po
+END
+nl.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/nl.po
+END
+fr.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/fr.gmo
+END
+it.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/it.po
+END
+nl.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/nl.gmo
+END
+hu.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/hu.gmo
+END
+lv.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/lv.po
+END
+pt.po
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/pt.po
+END
+stamp-po
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/stamp-po
+END
+lv.gmo
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/lv.gmo
+END
+LINGUAS
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/7/trunk/cosmos/celestia-1.5.1/po2/LINGUAS
+END

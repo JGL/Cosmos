@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video
+END
+AVideoGrabberFeatureUIHelper.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/AVideoGrabberFeatureUIHelper.h
+END
+AVideoGrabber.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/AVideoGrabber.cpp
+END
+AVideoGrabberTypesAndEnums.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/AVideoGrabberTypesAndEnums.h
+END
+AVideoGrabber.h
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/3/trunk/cosmos/cosmosOF/src/Video/AVideoGrabber.h
+END
